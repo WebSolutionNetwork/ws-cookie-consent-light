@@ -2,7 +2,7 @@
 
 A lightweight and customizable GDPR cookie consent banner for WordPress, developed by **Web Solution Network**.
 
-[![WordPress Plugin](https://img.shields.io/badge/WordPress-v1.0.2-blue)](https://wordpress.org/plugins/ws-cookie-consent-light-by-web-solution-network/)
+[![WordPress Plugin](https://wordpress.org/plugins/ws-cookie-consent-light-by-web-solution-network/)
 
 ---
 
@@ -42,7 +42,7 @@ A lightweight and customizable GDPR cookie consent banner for WordPress, develop
 
 ##  Author
 **Web Solution Network**  
- [https://web-solution.gr](https://web-solution.gr)
+ [https://web-solution.gr]
 
 ---
 
