@@ -1,0 +1,26 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: WS Cookie Consent 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-08 00:00+0000\n"
+"PO-Revision-Date: 2025-10-08 00:00+0000\n"
+"Last-Translator: Web Solution Network <info@web-solution.gr>\n"
+"Language-Team: Greek <el@translation.team>\n"
+"Language: el_GR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ws-cookie-consent.php: (default message)
+msgid "This website uses cookies to ensure you get the best experience on our website."
+msgstr "Αυτή η ιστοσελίδα χρησιμοποιεί cookies για να διασφαλίσει ότι θα έχετε την καλύτερη εμπειρία στην ιστοσελίδα μας."
+
+#: public/js/ws-cookie.js: (accept)
+msgid "Accept all"
+msgstr "Αποδοχή όλων"
+
+msgid "Reject"
+msgstr "Απόρριψη"
+
+msgid "Settings"
+msgstr "Ρυθμίσεις"
