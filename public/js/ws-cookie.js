@@ -40,6 +40,11 @@
     if (data.background) $b.css('background', data.background);
     if (data.text_color) $b.css('color', data.text_color);
 
+    var size = parseInt(data.text_size, 10);
+    if (!isNaN(size) && size > 0) {
+      $b.css('font-size', size + 'px');
+    }
+
     if (data.position === 'top') {
       $b.addClass('ws-top').removeClass('ws-bottom');
     } else {

@@ -33,6 +33,7 @@ class WS_Cookie_Loader {
             'position' => isset($opts['position']) ? $opts['position'] : 'bottom',
             'background' => isset($opts['background']) ? $opts['background'] : '#111',
             'text_color' => isset($opts['text_color']) ? $opts['text_color'] : '#fff',
+            'text_size' => isset($opts['text_size']) ? intval($opts['text_size']) : 16,
             'message' => isset($opts['message']) ? $opts['message'] : 'This website uses cookies.',
             'accept_text' => isset($opts['accept_text']) ? $opts['accept_text'] : 'Accept all',
             'reject_text' => isset($opts['reject_text']) ? $opts['reject_text'] : 'Reject',

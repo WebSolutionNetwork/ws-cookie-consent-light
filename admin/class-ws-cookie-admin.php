@@ -128,6 +128,14 @@ class WS_Cookie_Admin {
         );
 
         add_settings_field(
+            'text_size',
+            'Text Size (px)',
+            array( $this, 'text_size_callback' ),
+            'ws-cookie-consent-admin',
+            'ws_cookie_setting_section'
+        );
+
+        add_settings_field(
             'position',
             'Position',
             array( $this, 'position_callback' ),
@@ -193,6 +201,7 @@ add_settings_field(
     $new_input['message']      = isset( $input['message'] ) ? sanitize_text_field( $input['message'] ) : '';
     $new_input['background']   = isset( $input['background'] ) ? sanitize_text_field( $input['background'] ) : '#0b3d91';
     $new_input['text_color']   = isset( $input['text_color'] ) ? sanitize_text_field( $input['text_color'] ) : '#ffffff';
+    $new_input['text_size']    = isset( $input['text_size'] ) ? max( 10, min( 36, intval( $input['text_size'] ) ) ) : 16;
     $new_input['position']     = ( isset( $input['position'] ) && in_array( $input['position'], array( 'bottom','top' ), true ) )
                                  ? $input['position'] : 'bottom';
     $new_input['privacy_link'] = isset( $input['privacy_link'] ) ? esc_url_raw( $input['privacy_link'] ) : '';
@@ -241,6 +250,11 @@ public function settings_text_callback() {
     public function text_color_callback() {
         $val = isset($this->options['text_color']) ? $this->options['text_color'] : '#fff';
         echo '<input type="text" class="ws-color-field" name="' . esc_attr( WS_COOKIE_OPTION ) . '[text_color]" value="' . esc_attr( $val ) . '" />';
+    }
+
+    public function text_size_callback() {
+        $val = isset($this->options['text_size']) ? intval($this->options['text_size']) : 16;
+        echo '<input type="number" min="10" max="36" name="' . esc_attr( WS_COOKIE_OPTION ) . '[text_size]" value="' . esc_attr( $val ) . '" />';
     }
 
     public function position_callback() {
